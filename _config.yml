@@ -1,0 +1,13 @@
+title: jizzzzz
+description: Embedded firmware, Raspberry Pi tools and measurements.
+url: https://jizzzzz.github.io
+baseurl: ""
+theme: minima
+author: jizzzzz
+github_username: jizzzzz
+minima:
+  social_links:
+    github: jizzzzz
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
