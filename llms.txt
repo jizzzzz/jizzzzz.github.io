@@ -12,7 +12,7 @@
 
 ## Contributing
 
-- [All open contributor issues across these projects](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Ajizzzzz+label%3A%22good+first+issue%22%2C%22help+wanted%22)
+- [All open contributor issues across these projects](https://github.com/search?q=user%3Ajizzzzz+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22%2C%22help+wanted%22&type=issues)
 - SWD Flasher: [good first issues](https://github.com/jizzzzz/swd-flasher/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), [help wanted](https://github.com/jizzzzz/swd-flasher/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22), [AGENTS.md](https://github.com/jizzzzz/swd-flasher/blob/main/AGENTS.md)
 - BMS Bench: [good first issues](https://github.com/jizzzzz/bms-bench/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), [help wanted](https://github.com/jizzzzz/bms-bench/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22), [AGENTS.md](https://github.com/jizzzzz/bms-bench/blob/main/AGENTS.md)
 - PiLink: [good first issues](https://github.com/jizzzzz/pilink/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), [help wanted](https://github.com/jizzzzz/pilink/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22), [AGENTS.md](https://github.com/jizzzzz/pilink/blob/main/AGENTS.md)
