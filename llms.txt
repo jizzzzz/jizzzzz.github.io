@@ -1,0 +1,27 @@
+# jizzzzz
+
+> Embedded firmware, Raspberry Pi tools and measurements by jizzzzz. All projects below are open source (MIT) on GitHub, with tests that run without hardware, an AGENTS.md for AI coding agents, and open issues labelled "good first issue" or "help wanted" that describe the files to touch and when the work is done.
+
+## Projects
+
+- [SWD Flasher](https://github.com/jizzzzz/swd-flasher): flash and probe nRF54L15 and other SWD targets from a Raspberry Pi's GPIO pins (three wires, no J-Link) or a J-Link / CMSIS-DAP probe, through OpenOCD. Python CLI and desktop app.
+- [BMS Bench](https://github.com/jizzzzz/bms-bench): open-source battery monitor for the Raspberry Pi. Reads BMS / fuel-gauge chips over I2C and telemetry over UART and Bluetooth LE; live dashboard, history and analysis. Python, PySide6.
+- [PiLink](https://github.com/jizzzzz/pilink): Linux receiver that lets a PC's keyboard, mouse, clipboard and files be used on a Raspberry Pi over one encrypted link (uinput, Wayland and X11). Python.
+- [Pi Remote for Windows](https://github.com/jizzzzz/pi-remote-windows): the Windows tray app and installer that sends input, clipboard and files to PiLink. C# and PowerShell. Downloads and docs: [Pi Remote](https://jizzzzz.github.io/PiRemote/) ([llms.txt](https://jizzzzz.github.io/PiRemote/llms.txt)).
+- [Restaurant Manager](https://github.com/jizzzzz/restaurant-manager): offline POS, kitchen tickets, GST bills, expenses and profit reports for Indian restaurants; Windows, Linux and Raspberry Pi. Python, PySide6, SQLite.
+
+## Contributing
+
+- [All open contributor issues across these projects](https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Ajizzzzz+label%3A%22good+first+issue%22%2C%22help+wanted%22)
+- SWD Flasher: [good first issues](https://github.com/jizzzzz/swd-flasher/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), [help wanted](https://github.com/jizzzzz/swd-flasher/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22), [AGENTS.md](https://github.com/jizzzzz/swd-flasher/blob/main/AGENTS.md)
+- BMS Bench: [good first issues](https://github.com/jizzzzz/bms-bench/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), [help wanted](https://github.com/jizzzzz/bms-bench/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22), [AGENTS.md](https://github.com/jizzzzz/bms-bench/blob/main/AGENTS.md)
+- PiLink: [good first issues](https://github.com/jizzzzz/pilink/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), [help wanted](https://github.com/jizzzzz/pilink/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22), [AGENTS.md](https://github.com/jizzzzz/pilink/blob/main/AGENTS.md)
+- Pi Remote for Windows: [help wanted](https://github.com/jizzzzz/pi-remote-windows/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22), [AGENTS.md](https://github.com/jizzzzz/pi-remote-windows/blob/main/AGENTS.md)
+- Restaurant Manager: [good first issues](https://github.com/jizzzzz/restaurant-manager/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), [help wanted](https://github.com/jizzzzz/restaurant-manager/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22), [AGENTS.md](https://github.com/jizzzzz/restaurant-manager/blob/main/AGENTS.md)
+- AI-assisted pull requests are welcome when a person has reviewed and tested the change and says so in the PR.
+
+## Notes
+
+- [Cut the power at every flash write](https://jizzzzz.github.io/2026/12/10/cut-the-power-at-every-flash-write.html): a power-cut test that found data-loss bugs in two flash key-value stores
+- [Windows keyboard and mouse on a Raspberry Pi under Wayland](https://jizzzzz.github.io/2026/12/10/windows-keyboard-mouse-on-a-raspberry-pi-under-wayland.html): how Pi Remote and PiLink work
+- [Flash an nRF54L15 from a Raspberry Pi with three wires](https://jizzzzz.github.io/2026/12/15/flash-an-nrf54l15-from-a-raspberry-pi-with-three-wires.html): the story behind SWD Flasher
